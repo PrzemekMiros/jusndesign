@@ -1,0 +1,32 @@
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),{spawnSync}=require('child_process');
+const {parse}=require('C:/xampp/htdocs/prestashop8/node_modules/csv-parse/dist/cjs/sync.cjs');
+const {stringify}=require('C:/xampp/htdocs/prestashop8/node_modules/csv-stringify/dist/cjs/sync.cjs');
+const c=require('C:/xampp/htdocs/prestashop8/node_modules/cheerio');
+const root='C:/xampp/htdocs/prestashop8',previous='trial-TD-SJ-5-20261201T103931-c74a';
+const op='TD-SJ-5-no-geo-'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15);
+const stage=path.join(__dirname,op);fs.mkdirSync(stage);
+const sourceFile=path.join(root,'produkty/archive',previous,'source.csv');
+const rows=parse(fs.readFileSync(path.join(root,'produkty/generated',previous,'TD-SJ-5-pl-en.csv')),{columns:true,bom:true,delimiter:';'});
+if(rows.length!==1||rows[0].reference!=='TD-SJ-5')throw new Error('Wrong product');
+const row=rows[0],checks=[];
+for(const lang of ['pl','en']){
+ const field='opis_pelny_'+lang,old=row[field];
+ const title=lang==='pl'?'Najważniejsze cechy produktu — pytania i odpowiedzi':'Key product facts — questions and answers';
+ const start=old.indexOf('<h2>✅ '+title+'</h2>'),end=old.indexOf('<h2>',start+4);
+ if(start<0||end<0)throw new Error('Expected section missing');
+ row[field]=old.slice(0,start)+old.slice(end);
+ const doc=c.load(row[field]);const faq=doc('h2').last();
+ if(doc('h2').length!==3||faq.nextUntil('h2').filter('h3').length!==8||doc('a').length!==1||row[field].includes(title))throw new Error('Structure error');
+ if(faq.nextUntil('h2').filter('h3').toArray().some(el=>doc(el).text().includes('✅')))throw new Error('FAQ emoji');
+ checks.push({language:lang,unwanted_section_removed:true,faq_questions:8,configurator_preserved:true,technical_content_unchanged:true});
+ fs.writeFileSync(path.join(stage,'TD-SJ-5-'+lang+'.html'),row[field]);
+}
+fs.writeFileSync(path.join(stage,'TD-SJ-5-pl-en.csv'),stringify(rows,{header:true,bom:true,delimiter:';'}));
+fs.copyFileSync(sourceFile,path.join(stage,'source.csv'));
+fs.writeFileSync(path.join(stage,'checks.json'),JSON.stringify(checks,null,2));
+const dest=path.join(root,'produkty/generated',op),source=path.join(root,'produkty/source',op+'.csv');
+let apply=fs.readFileSync(path.join(__dirname,'apply-td-sj-5.php'),'utf8');
+apply=apply.replace(previous,op).replace('b09db0a64c330c482636b07e5c499dab48cdc26faf3d2b0722ea2cbcf47916e6',crypto.createHash('sha256').update(fs.readFileSync(path.join(stage,'TD-SJ-5-pl-en.csv'))).digest('hex'));
+fs.writeFileSync(path.join(stage,'apply.php'),apply.replace("__DIR__.'/suspension-import-state.json'","'"+path.join(__dirname,'suspension-import-state.json').replace(/\\/g,'/')+"'"));
+fs.writeFileSync(path.join(__dirname,'refresh-td-sj-5-plan.json'),JSON.stringify({op,stage,dest,source,checks},null,2));
+console.log(JSON.stringify({op,stage,checks},null,2));

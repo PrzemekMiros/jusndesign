@@ -1,0 +1,28 @@
+const fs=require('fs'),path=require('path'),{spawnSync}=require('child_process');
+const root='C:/xampp/htdocs/prestashop8',plan=JSON.parse(fs.readFileSync(path.join(__dirname,'category17-descriptions-plan.json')));
+const source=path.join(root,'produkty/source',plan.op+'.csv'),dest=path.join(root,'produkty/generated',plan.op);
+if(fs.existsSync(dest))throw new Error('Already prepared');
+fs.copyFileSync(path.join(plan.stage,'source.csv'),source);
+const prep=spawnSync(process.execPath,['produkty/scripts/process.mjs','prepare','--source',source,'--operation',plan.op],{cwd:root,encoding:'utf8'});
+if(prep.status!==0)throw new Error(prep.stderr);
+fs.mkdirSync(dest);
+fs.copyFileSync(path.join(plan.stage,'tough-dog-opisy-pl-en.csv'),path.join(dest,'tough-dog-opisy-pl-en.csv'));
+const test=spawnSync(process.execPath,['produkty/scripts/test.mjs'],{cwd:root,encoding:'utf8'});
+if(test.status!==0)throw new Error('Pipeline tests failed');
+const appliedRun=spawnSync('C:/xampp/php/php.exe',[path.join(plan.stage,'apply.php'),'--apply'],{encoding:'utf8'});
+if(appliedRun.status!==0)throw new Error(appliedRun.stdout+'\n'+appliedRun.stderr);
+const applied=JSON.parse(appliedRun.stdout.trim().split(/\r?\n/).at(-1)),operation=path.basename(applied.directory);
+let validator=fs.readFileSync(path.join(__dirname,'validate-applied-descriptions.cjs'),'utf8').replaceAll('description-apply-20261201-110320',operation);
+const vf=path.join(__dirname,'validate-category17-applied.cjs');fs.writeFileSync(vf,validator);
+const validation=spawnSync(process.execPath,[vf],{encoding:'utf8'});
+if(validation.status!==0)throw new Error(validation.stdout+'\n'+validation.stderr);
+const report=path.join(root,'produkty/reports',operation),archive=path.join(root,'produkty/archive',operation);
+for(const name of ['structure-check.json','source-issues.csv']){fs.copyFileSync(path.join(plan.stage,name),path.join(report,name));fs.copyFileSync(path.join(report,name),path.join(archive,'reports',name));}
+fs.writeFileSync(path.join(report,'pipeline-test.log'),test.stdout+'\n'+test.stderr);
+fs.copyFileSync(path.join(root,'.agents/skills/opisy-produktow/references/prompt.md'),path.join(archive,'prompt-used.md'));
+fs.appendFileSync(path.join(report,'README.md'),'\n\n## Aktualny układ opisów\n\nZakres: wszystkie 52 produkty należące do kategorii 17, w tym 2 nieaktywne. Dla każdej wersji PL i EN potwierdzono: 6 cech w osobnych wierszach (5 znaczników br), przycisk konfiguratora na samym końcu krótkiego opisu, brak osobnej sekcji pytań GEO, 8 praktycznych pytań FAQ bez emoji. Długi opis zaczyna się od gwiazdek i akapitu wprowadzającego.\n\nZachowano dane techniczne i kompletację uprzednio sprawdzonych opisów. Dla TD-SJ-5 wykorzystano ostatnią zaakceptowaną wersję indywidualną. Przeniesienie informacji między polami i usunięcie powtórzonych pytań nie rozstrzyga wcześniejszych niejasności źródła dotyczących 19 produktów.\n');
+fs.copyFileSync(path.join(report,'README.md'),path.join(archive,'reports/README.md'));
+const result={operation,applied,report,validation:JSON.parse(validation.stdout)};
+fs.writeFileSync(path.join(root,'produkty/archive',plan.op,'applied-operation.json'),JSON.stringify(result,null,2));
+fs.writeFileSync(path.join(__dirname,'category17-descriptions-result.json'),JSON.stringify(result,null,2));
+console.log(JSON.stringify(result,null,2));

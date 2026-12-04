@@ -19,6 +19,8 @@ inquiryOnly: true
 
 Aluminiowa zabudowa paki JD10 do GWM Poer, z montażem śrubowym bez wiercenia według opisu producenta.
 
+Do zabudowy dołączane są dwie belki dachowe. Schowek boczny jest opcją dodatkową.
+
 ## Dane produktu
 
 - **Materiał:** Stop aluminium

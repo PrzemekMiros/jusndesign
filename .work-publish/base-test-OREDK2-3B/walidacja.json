@@ -1,0 +1,18 @@
+{
+  "sku": "OREDK2-3B",
+  "lengths": {
+    "opis": 629,
+    "opis_dodatkowy_1": 537,
+    "opis_dodatkowy_2": 864,
+    "opis_dodatkowy_3": 850,
+    "opis_dodatkowy_4": 691
+  },
+  "table_rows": 13,
+  "status": "REVIEW",
+  "notes": [
+    "Zachowano źródłowe oznaczenie Lexus GX J120 2009–2013; wskazano potrzebę potwierdzenia.",
+    "Stały tekst użytkownika zachowany; deklaracje testów i zespołów rajdowych nie zostały niezależnie potwierdzone.",
+    "Nie powtórzono niejednoznacznej porady wymiany zbyt długich szpilek na dłuższe; zachowano warunki przylegania i montażu przez specjalistę."
+  ],
+  "other_columns_unchanged": true
+}

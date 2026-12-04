@@ -1,0 +1,19 @@
+{
+    "products": 52,
+    "translations": 104,
+    "fields_per_translation": 2,
+    "target": "http:\/\/localhost\/prestashop8\/",
+    "languages": [
+        {
+            "id_lang": 1,
+            "iso_code": "pl"
+        },
+        {
+            "id_lang": 2,
+            "iso_code": "en"
+        }
+    ],
+    "source_csv_sha256": "54cbe79c05c58568a0577ad60833253a85b1e092b162fc0380f3e73505a81a7b",
+    "directory": "C:\\Users\\ZMIEN NAZWE 1\\Desktop\\Strony www\\jusndesign\\.work-publish\/description-apply-20261201-110320",
+    "committed": true
+}

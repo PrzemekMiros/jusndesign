@@ -1,0 +1,14 @@
+const fs=require('fs'),path=require('path');
+const {parse}=require('C:/xampp/htdocs/prestashop8/node_modules/csv-parse/dist/cjs/sync.cjs'),{stringify}=require('C:/xampp/htdocs/prestashop8/node_modules/csv-stringify/dist/cjs/sync.cjs');
+const dir=path.join(__dirname,'base-OREDK2-3B-no-type');fs.mkdirSync(dir,{recursive:true});
+const rows=parse(fs.readFileSync(path.join(__dirname,'base-OREDK2-3B-headings/opis-testowy.csv'),'utf8'),{columns:true,delimiter:';',bom:true});
+if(rows.length!==1||rows[0].produkt_sku!=='OREDK2-3B')throw Error('Wrong source');
+const row=rows[0],remove='<li><strong>Rodzaj:</strong> dystanse do kół.</li>';
+if(!row.opis_dodatkowy_1.includes(remove))throw Error('Missing expected text');
+row.opis_dodatkowy_1=row.opis_dodatkowy_1.replace(remove,'');
+const lengths=Object.fromEntries(['opis','opis_dodatkowy_1','opis_dodatkowy_2','opis_dodatkowy_3','opis_dodatkowy_4'].map(k=>[k,row[k].length]));
+if(Object.values(lengths).some(n=>n>1000))throw Error('Limit');
+fs.writeFileSync(path.join(dir,'opis-testowy.csv'),stringify(rows,{header:true,delimiter:';',bom:true}));
+fs.writeFileSync(path.join(dir,'validation.json'),JSON.stringify({lengths,removed_field:'Rodzaj',other_content_preserved:true,source_review_notes_retained:true},null,2));
+fs.writeFileSync(path.join(__dirname,'apply-base-no-type.php'),fs.readFileSync(path.join(__dirname,'apply-base-headings.php'),'utf8').replace('base-OREDK2-3B-headings/opis-testowy.csv','base-OREDK2-3B-no-type/opis-testowy.csv'));
+console.log(JSON.stringify(lengths));

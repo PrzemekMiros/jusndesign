@@ -1,0 +1,14 @@
+{
+  "produkt_id": "39221322",
+  "sku": "OREDK0-1",
+  "lengths": {
+    "opis": 382,
+    "opis_dodatkowy_1": 408,
+    "opis_dodatkowy_2": 533,
+    "opis_dodatkowy_3": 364,
+    "opis_dodatkowy_4": 510
+  },
+  "status": "REVIEW",
+  "note": "Materiał: nazwa i opis wskazują stal, opis_dodatkowy_1 aluminium 6061 T6. W nowych polach pominięto deklarację materiału. Zachowana nazwa źródłowa nadal zawiera stal. Wersja testowa, niegotowa do publikacji bez potwierdzenia materiału. Pominięto nieudokumentowane ogólniki o testach i zespołach rajdowych.",
+  "other_columns_unchanged": true
+}

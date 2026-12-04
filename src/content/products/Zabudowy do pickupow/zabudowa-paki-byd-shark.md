@@ -30,7 +30,8 @@ Installation:
 
 ## Standardowe wyposażenie zabudowy:
 
-- Zabudowa posiada otwierane tylne i boczne drzwi, w jednych z bocznych drzwi jest umieszczony schowek.  
+- Do zabudowy dołączane są dwie belki dachowe.
+- Zabudowa posiada otwierane tylne i boczne drzwi.  
 - Zamki drzwi posiadają zabezpieczenie gumowe zapobiegające przed dostawaniem się wilgoci, brudu, czy zamarzaniem.
 - Oświetlenie wewnętrzne, 
 - Światło stop, 
@@ -43,8 +44,7 @@ Uchwyty umożliwiające podnoszenie zabudowy do góry są bardzo przydatne gdy p
 
 ## Opcjonalne wyposażenie: 
 
-- Dwie belki dachowe do montażu namiotu dachowego lub innych przedmiotów
-- Schowek w drzwiach bocznych, 
+- Schowek boczny.
 - Schowek umieszczony w drugim boku zabudowy
 - Schowek umieszczony na przednim panelu
 - Uchwyt na flage - przydatny przy poruszaniu się w warunkach pustynnych

@@ -1,0 +1,33 @@
+{
+  "operation": "20261201-092528-1844fa",
+  "source_rows": 290,
+  "unique_references": 52,
+  "generated_rows": 52,
+  "descriptions": 104,
+  "active": 50,
+  "inactive": 2,
+  "source_sha256": "a9131184c4ce17813e8d355b033f23f82d6583bb97f4469d07ff6283977648df",
+  "products_with_source_issues": [
+    "TD-RT9-1",
+    "TD-SJ-5",
+    "TD-SJ-4",
+    "TD-TTU-2R",
+    "TD-SJ-60-3",
+    "TD-GJT-1",
+    "TD-JCT9",
+    "TD-DR-1",
+    "TD-DM-1",
+    "TD-SJ-40-2.1",
+    "TD-NP-100-1R",
+    "TD-NP300R-1",
+    "TD-D40-1",
+    "TD-JLR-1",
+    "TD-JK-1",
+    "TD-THRR-1",
+    "TD-THR-1",
+    "TD-120R-1",
+    "TD-SJ-60-1"
+  ],
+  "structural_failures": [],
+  "database_updated": false
+}

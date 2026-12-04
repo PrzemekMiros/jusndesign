@@ -1,0 +1,20 @@
+[
+  {
+    "language": "pl",
+    "features_before_configurator": true,
+    "feature_lines": 6,
+    "line_breaks": 5,
+    "configurator_last": true,
+    "long_starts_with_stars": true,
+    "no_geo_section": true
+  },
+  {
+    "language": "en",
+    "features_before_configurator": true,
+    "feature_lines": 6,
+    "line_breaks": 5,
+    "configurator_last": true,
+    "long_starts_with_stars": true,
+    "no_geo_section": true
+  }
+]

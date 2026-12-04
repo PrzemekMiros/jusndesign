@@ -1,0 +1,15 @@
+const fs=require('fs'),path=require('path');
+const {parse}=require('C:/xampp/htdocs/prestashop8/node_modules/csv-parse/dist/cjs/sync.cjs'),{stringify}=require('C:/xampp/htdocs/prestashop8/node_modules/csv-stringify/dist/cjs/sync.cjs');
+const target='C:/xampp/htdocs/prestashop8/.agents/skills/opisy-produktow/references/opisy-produktow.md';
+let prompt=fs.readFileSync(target,'utf8');
+prompt=prompt.replace('Użyj tabeli HTML z dokładnie','Zacznij dokładnie od <h2>✅ Pasuje do:</h2>, bezpośrednio nad tabelą. Użyj tabeli HTML z dokładnie').replace('<table><thead>','<h2>✅ Pasuje do:</h2><table><thead>').replace('<h2>Zastosowanie i kluczowe cechy</h2>','<h2>✅ Zastosowanie i kluczowe cechy</h2>').replace('Przygotuj krótkie FAQ:','Zacznij dokładnie od <h2>✅ Najczęściej zadawane pytania</h2>, nad pytaniami i odpowiedziami. Przygotuj krótkie FAQ:').replace('opcjonalny główny nagłówek może zaczynać się od ✅.','każdy nagłówek H2 musi zaczynać się od ✅ i spacji. Pole opis nadal nie zawiera nagłówka.').replace('2. Poprawność HTML i zgodność funkcji każdej sekcji z jej polem.','2. Poprawność HTML i zgodność funkcji każdej sekcji z jej polem. Każdy H2 zaczyna się od ✅. Pola dodatkowe mają kolejno nagłówki: ✅ Specyfikacja techniczna; ✅ Pasuje do:; ✅ Zastosowanie i kluczowe cechy; ✅ Najczęściej zadawane pytania. Nagłówki wliczają się do limitu 1000 znaków.');
+fs.writeFileSync(path.join(__dirname,'base-headings-prompt.md'),prompt);
+const row=parse(fs.readFileSync(path.join(__dirname,'base-test-OREDK2-3B/opis-testowy.csv'),'utf8'),{columns:true,delimiter:';',bom:true})[0];
+row.opis_dodatkowy_2='<h2>✅ Pasuje do:</h2>'+row.opis_dodatkowy_2;
+row.opis_dodatkowy_3=row.opis_dodatkowy_3.replace('<h2>','<h2>✅ ');
+row.opis_dodatkowy_4='<h2>✅ Najczęściej zadawane pytania</h2>'+row.opis_dodatkowy_4;
+const lengths=Object.fromEntries(['opis','opis_dodatkowy_1','opis_dodatkowy_2','opis_dodatkowy_3','opis_dodatkowy_4'].map(k=>[k,row[k].length]));if(Object.values(lengths).some(n=>n>1000))throw Error('Limit');
+const dir=path.join(__dirname,'base-OREDK2-3B-headings');fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'opis-testowy.csv'),stringify([row],{header:true,delimiter:';',bom:true}));
+fs.writeFileSync(path.join(dir,'lengths.json'),JSON.stringify(lengths,null,2));
+fs.writeFileSync(path.join(__dirname,'apply-base-headings.php'),fs.readFileSync(path.join(__dirname,'apply-OREDK2-3B.php'),'utf8').replace('base-test-OREDK2-3B/opis-testowy.csv','base-OREDK2-3B-headings/opis-testowy.csv'));
+console.log(JSON.stringify(lengths));

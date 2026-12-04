@@ -31,7 +31,8 @@ Installation:
 
 ## Standard Canopy Equipment:
 
-- The canopy features opening rear and side doors; one of the side doors includes a storage compartment.  
+- Two roof crossbars are included with the canopy.
+- The canopy features opening rear and side doors.  
 - Door locks are equipped with rubber seals to prevent moisture, dirt ingress, and freezing.
 - Interior lighting. 
 - Third brake light. 
@@ -44,8 +45,7 @@ Lifting brackets that allow the canopy to be raised are especially useful if you
 
 ## Optional Equipment: 
 
-- Two roof crossbars for mounting a rooftop tent or other equipment.
-- Storage compartment in the side door. 
+- Side storage compartment.
 - Storage compartment installed on the opposite side of the canopy.
 - Storage compartment installed on the front panel.
 - Flag mount – useful when driving in desert conditions.

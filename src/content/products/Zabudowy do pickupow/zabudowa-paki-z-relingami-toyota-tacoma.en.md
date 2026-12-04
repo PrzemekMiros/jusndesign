@@ -26,6 +26,8 @@ installation:
 
 **Note:** Designed for Toyota Tacoma (Short Bed). Features a ventilation window for optimal airflow.
 
+The canopy includes two roof crossbars. A side storage compartment is available as an optional extra.
+
 Unlock your pickup bed organization dreams with JUSN! This professional canopy system for Toyota Tacoma offers a distinctive look and robust performance, perfect for off-road adventures and heavy-duty travel.
 
 ### Technical Details:

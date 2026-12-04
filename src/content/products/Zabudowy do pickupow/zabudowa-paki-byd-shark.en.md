@@ -32,6 +32,8 @@ installation:
 
 **Specification:** Truck Bed Canopy for BYD Shark 6 (Canopy with a ventilation window). Designed for Pickup Trunk - Short Bed.
 
+The canopy includes two roof crossbars. A side storage compartment is available as an optional extra.
+
 Unlock your pickup bed organization dreams with JUSN! This canopy combines safety, functionality, and modern design.
 
 

@@ -1,0 +1,1738 @@
+[
+  {
+    "produkt_id": "39221322",
+    "sku": "OREDK0-1",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 333,
+      "opis_dodatkowy_2": 416,
+      "opis_dodatkowy_3": 271,
+      "opis_dodatkowy_4": 299
+    },
+    "notes": [
+      "Stal w nazwie i pierwotnym opisie jest sprzeczna ze stałym tekstem o aluminium 6061 T6."
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221325",
+    "sku": "OREDK2-1A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 539,
+      "opis_dodatkowy_2": 852,
+      "opis_dodatkowy_3": 337,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221326",
+    "sku": "OREDK2-1B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 539,
+      "opis_dodatkowy_2": 852,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 321
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221327",
+    "sku": "OREDK2-2B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 429,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221329",
+    "sku": "OREDK2-3B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 885,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 488
+    },
+    "notes": [
+      "Źródłowe oznaczenie Lexus GX J120 2009–2013 wymaga potwierdzenia."
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221345",
+    "sku": "OREDK2-1C",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 539,
+      "opis_dodatkowy_2": 852,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221346",
+    "sku": "OREDK2-3c",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 885,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 488
+    },
+    "notes": [
+      "Źródłowe oznaczenie Lexus GX J120 2009–2013 wymaga potwierdzenia."
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221347",
+    "sku": "OREDK3-1B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 244,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221348",
+    "sku": "OREDK3-1A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 244,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221349",
+    "sku": "OREDK2-4B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 513,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221350",
+    "sku": "OREDK2-2C",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 431,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221352",
+    "sku": "OREDK2-1B-BC",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 800,
+      "opis_dodatkowy_3": 704,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221353",
+    "sku": "OREDK2-1A-BC",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 800,
+      "opis_dodatkowy_3": 704,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221354",
+    "sku": "OREDK5-1B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 534,
+      "opis_dodatkowy_2": 382,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221355",
+    "sku": "OREDK6-1A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 640,
+      "opis_dodatkowy_3": 550,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221356",
+    "sku": "OREDK7-1B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 497,
+      "opis_dodatkowy_2": 500,
+      "opis_dodatkowy_3": 550,
+      "opis_dodatkowy_4": 300
+    },
+    "notes": [
+      "Różne gwinty w źródle: M12x1.5, 1/2-20"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221357",
+    "sku": "OREDK8-1B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 484,
+      "opis_dodatkowy_2": 441,
+      "opis_dodatkowy_3": 550,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221358",
+    "sku": "OREDK2-1A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 541,
+      "opis_dodatkowy_2": 800,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221359",
+    "sku": "OREDK2-1A-BC-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 800,
+      "opis_dodatkowy_3": 704,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221360",
+    "sku": "OREDK2-1B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 541,
+      "opis_dodatkowy_2": 800,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221361",
+    "sku": "OREDK2-1B-BC-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 800,
+      "opis_dodatkowy_3": 704,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221363",
+    "sku": "OREDK0-5",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 379,
+      "opis_dodatkowy_2": 224,
+      "opis_dodatkowy_3": 122,
+      "opis_dodatkowy_4": 301
+    },
+    "notes": [
+      "Brak listy modeli i roczników"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221364",
+    "sku": "OREDK6.1-1A-BC",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 725,
+      "opis_dodatkowy_3": 704,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221365",
+    "sku": "OREDK6.1-1B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 533,
+      "opis_dodatkowy_2": 725,
+      "opis_dodatkowy_3": 704,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221366",
+    "sku": "OREDK4-1B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 485,
+      "opis_dodatkowy_2": 703,
+      "opis_dodatkowy_3": 350,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221397",
+    "sku": "OREDK4-1A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 485,
+      "opis_dodatkowy_2": 703,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221398",
+    "sku": "OREDK9-1B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 480,
+      "opis_dodatkowy_2": 657,
+      "opis_dodatkowy_3": 605,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "39221399",
+    "sku": "OREDK2-5A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 430,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "50430459",
+    "sku": "OREDK2.1-1B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 540,
+      "opis_dodatkowy_2": 238,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "50430460",
+    "sku": "OREDK10-1A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 190,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "50430461",
+    "sku": "OREDK10-1B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 190,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "50430462",
+    "sku": "OREDK10-1C",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 190,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "55647064",
+    "sku": "OREDK5-1A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 534,
+      "opis_dodatkowy_2": 382,
+      "opis_dodatkowy_3": 550,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "55647065",
+    "sku": "OREDK5-1C",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 534,
+      "opis_dodatkowy_2": 382,
+      "opis_dodatkowy_3": 550,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "55647066",
+    "sku": "OREDK2-3D",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 885,
+      "opis_dodatkowy_3": 550,
+      "opis_dodatkowy_4": 488
+    },
+    "notes": [
+      "Źródłowe oznaczenie Lexus GX J120 2009–2013 wymaga potwierdzenia."
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "55647328",
+    "sku": "OREDK2-5B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 430,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "61158129",
+    "sku": "OREDK7-1A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 511,
+      "opis_dodatkowy_2": 500,
+      "opis_dodatkowy_3": 464,
+      "opis_dodatkowy_4": 355
+    },
+    "notes": [
+      "Sprzeczna liczba dystansów: nazwa 4, opis 2"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "61158130",
+    "sku": "OREDK9-1A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 657,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "61158131",
+    "sku": "OREDK4-1D",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 535,
+      "opis_dodatkowy_2": 703,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "61158132",
+    "sku": "OREDK2-1D",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 539,
+      "opis_dodatkowy_2": 800,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "61158133",
+    "sku": "OREDK2-6D",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 357,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "61158134",
+    "sku": "OREDK2-6A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 357,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "61158135",
+    "sku": "OREDK2-6B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 357,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "61158136",
+    "sku": "OREDK7-1D",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 478,
+      "opis_dodatkowy_2": 500,
+      "opis_dodatkowy_3": 464,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "61158137",
+    "sku": "OREDK2-7B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 188,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "61158138",
+    "sku": "OREDK5-1D",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 534,
+      "opis_dodatkowy_2": 382,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62268081",
+    "sku": "OREDK7-1D-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 441,
+      "opis_dodatkowy_2": 500,
+      "opis_dodatkowy_3": 464,
+      "opis_dodatkowy_4": 300
+    },
+    "notes": [
+      "Różne gwinty w źródle: M12x1.5, 1/2-20"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62268082",
+    "sku": "OREDK3-1A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 540,
+      "opis_dodatkowy_2": 244,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62268083",
+    "sku": "OREDK3-1B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 540,
+      "opis_dodatkowy_2": 244,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62268084",
+    "sku": "OREDK2-1D-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 574,
+      "opis_dodatkowy_2": 800,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 383
+    },
+    "notes": [
+      "Sprzeczna liczba dystansów: nazwa 2, opis 4"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62268085",
+    "sku": "OREDK2-1C-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 541,
+      "opis_dodatkowy_2": 800,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62268086",
+    "sku": "OREDK2.1-1B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 542,
+      "opis_dodatkowy_2": 238,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62268087",
+    "sku": "OREDK2-2B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 539,
+      "opis_dodatkowy_2": 431,
+      "opis_dodatkowy_3": 550,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62268088",
+    "sku": "OREDK2-2C-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 539,
+      "opis_dodatkowy_2": 431,
+      "opis_dodatkowy_3": 550,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564060",
+    "sku": "OREDK2-3D-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 885,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 488
+    },
+    "notes": [
+      "Źródłowe oznaczenie Lexus GX J120 2009–2013 wymaga potwierdzenia."
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564061",
+    "sku": "OREDK2-3B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 885,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 488
+    },
+    "notes": [
+      "Źródłowe oznaczenie Lexus GX J120 2009–2013 wymaga potwierdzenia."
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564062",
+    "sku": "OREDK8-1B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 440,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564063",
+    "sku": "OREDK2-3C-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 885,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 488
+    },
+    "notes": [
+      "Źródłowe oznaczenie Lexus GX J120 2009–2013 wymaga potwierdzenia."
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564064",
+    "sku": "OREDK2-6A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 499,
+      "opis_dodatkowy_2": 357,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 300
+    },
+    "notes": [
+      "Różne gwinty w źródle: M12x1.5, M14x1.5"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564065",
+    "sku": "OREDK2-6D-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 499,
+      "opis_dodatkowy_2": 357,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 300
+    },
+    "notes": [
+      "Różne gwinty w źródle: M12x1.5, M14x1.5"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564066",
+    "sku": "OREDK2-6B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 499,
+      "opis_dodatkowy_2": 357,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 300
+    },
+    "notes": [
+      "Różne gwinty w źródle: M12x1.5, M14x1.5"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564067",
+    "sku": "OREDK4-1A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 703,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564068",
+    "sku": "OREDK4-1D-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 570,
+      "opis_dodatkowy_2": 703,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 356
+    },
+    "notes": [
+      "Sprzeczna liczba dystansów: nazwa 2, opis 4"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564069",
+    "sku": "OREDK5-1A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 382,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564070",
+    "sku": "OREDK5-1C-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 382,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564071",
+    "sku": "OREDK2-5A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 539,
+      "opis_dodatkowy_2": 426,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564072",
+    "sku": "OREDK5-1D-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 382,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564073",
+    "sku": "OREDK4-1B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 520,
+      "opis_dodatkowy_2": 703,
+      "opis_dodatkowy_3": 350,
+      "opis_dodatkowy_4": 356
+    },
+    "notes": [
+      "Sprzeczna liczba dystansów: nazwa 2, opis 4"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564074",
+    "sku": "OREDK2-5B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 539,
+      "opis_dodatkowy_2": 430,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564075",
+    "sku": "OREDK6-1A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 539,
+      "opis_dodatkowy_2": 640,
+      "opis_dodatkowy_3": 550,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564076",
+    "sku": "OREDK7-1A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 499,
+      "opis_dodatkowy_2": 500,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 300
+    },
+    "notes": [
+      "Różne gwinty w źródle: M12x1.5, 1/2-20"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564078",
+    "sku": "OREDK7-1B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 499,
+      "opis_dodatkowy_2": 500,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 300
+    },
+    "notes": [
+      "Różne gwinty w źródle: M12x1.5, 1/2-20"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564079",
+    "sku": "OREDK9-1A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 540,
+      "opis_dodatkowy_2": 657,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564080",
+    "sku": "OREDK9-1B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 540,
+      "opis_dodatkowy_2": 657,
+      "opis_dodatkowy_3": 434,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564081",
+    "sku": "OREDK10-1A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 540,
+      "opis_dodatkowy_2": 246,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564082",
+    "sku": "OREDK10-1B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 540,
+      "opis_dodatkowy_2": 246,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564083",
+    "sku": "OREDK10-1C-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 540,
+      "opis_dodatkowy_2": 201,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564084",
+    "sku": "OREDK2-7B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 489,
+      "opis_dodatkowy_2": 188,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564085",
+    "sku": "OREDK6.1-1A-BC-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 436,
+      "opis_dodatkowy_2": 724,
+      "opis_dodatkowy_3": 605,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564086",
+    "sku": "OREDK6.1-1B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 485,
+      "opis_dodatkowy_2": 724,
+      "opis_dodatkowy_3": 704,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62564087",
+    "sku": "OREDK2-4B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 489,
+      "opis_dodatkowy_2": 513,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "62941778",
+    "sku": "OREDK5-1B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 390,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "65488228",
+    "sku": "OREDK2-8A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 540,
+      "opis_dodatkowy_2": 184,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "65488229",
+    "sku": "OREDK2-8B",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 184,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "65488230",
+    "sku": "OREDK6.1-1D-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 541,
+      "opis_dodatkowy_2": 794,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "65488231",
+    "sku": "OREDK8-1A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 492,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "65488232",
+    "sku": "OREDK2-7C",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 190,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "66217487",
+    "sku": "OREDK2-7C-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 539,
+      "opis_dodatkowy_2": 190,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "67954056",
+    "sku": "DKOB-01-1215-10",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 669,
+      "opis_dodatkowy_2": 785,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "67954058",
+    "sku": "DKOB-01-1415-10",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 669,
+      "opis_dodatkowy_2": 577,
+      "opis_dodatkowy_3": 662,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "67954059",
+    "sku": "DKOB-01-14125-10",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 671,
+      "opis_dodatkowy_2": 420,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "67954061",
+    "sku": "DKOAM-01-1215-10",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 671,
+      "opis_dodatkowy_2": 497,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "67954062",
+    "sku": "DKOAM-01-1415-10",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 671,
+      "opis_dodatkowy_2": 596,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "67954064",
+    "sku": "DKOAV-01-1415-15",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 671,
+      "opis_dodatkowy_2": 646,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "67954065",
+    "sku": "DKOF-01-1215-20",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 541,
+      "opis_dodatkowy_2": 524,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "67954066",
+    "sku": "DKOS-01-12125-20",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 543,
+      "opis_dodatkowy_2": 428,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "67954068",
+    "sku": "OREDK12-1A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 270,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "67954072",
+    "sku": "OREDK12-1D-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 270,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "67954074",
+    "sku": "OREDK12-1B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 270,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "67954075",
+    "sku": "OREDK11-1A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 539,
+      "opis_dodatkowy_2": 347,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68073198",
+    "sku": "DKOF-01-1215-25",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 541,
+      "opis_dodatkowy_2": 524,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68073199",
+    "sku": "DKOS-01-12125-25",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 543,
+      "opis_dodatkowy_2": 428,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68073200",
+    "sku": "DKOS-01-12125-30",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 543,
+      "opis_dodatkowy_2": 428,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68073201",
+    "sku": "DKOB-01-1215-15",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 669,
+      "opis_dodatkowy_2": 785,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68073202",
+    "sku": "DKOB-01-1215-20",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 669,
+      "opis_dodatkowy_2": 785,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68073203",
+    "sku": "DKOB-01-1415-15",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 669,
+      "opis_dodatkowy_2": 577,
+      "opis_dodatkowy_3": 662,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68073204",
+    "sku": "DKOB-01-1415-20",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 669,
+      "opis_dodatkowy_2": 505,
+      "opis_dodatkowy_3": 662,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68073205",
+    "sku": "DKOB-01-14125-15",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 671,
+      "opis_dodatkowy_2": 420,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68073206",
+    "sku": "DKOB-01-14125-20",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 630,
+      "opis_dodatkowy_2": 420,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68179474",
+    "sku": "DKOAV-01-1415-20",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 671,
+      "opis_dodatkowy_2": 646,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68179475",
+    "sku": "DKOAM-01-1415-15",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 671,
+      "opis_dodatkowy_2": 596,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68179476",
+    "sku": "DKOAM-01-1415-20",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 671,
+      "opis_dodatkowy_2": 596,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68179477",
+    "sku": "DKOAM-01-1215-15",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 671,
+      "opis_dodatkowy_2": 497,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68179478",
+    "sku": "DKOAM-01-1215-20",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 671,
+      "opis_dodatkowy_2": 497,
+      "opis_dodatkowy_3": 534,
+      "opis_dodatkowy_4": 473
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "68592035",
+    "sku": "OREDK2-1A-SJ",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 481,
+      "opis_dodatkowy_2": 800,
+      "opis_dodatkowy_3": 704,
+      "opis_dodatkowy_4": 405
+    },
+    "notes": [
+      "Brak potwierdzonej liczby dystansów w zestawie"
+    ],
+    "oversize": []
+  },
+  {
+    "produkt_id": "69626000",
+    "sku": "OREDK2-5D",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 430,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "69626001",
+    "sku": "OREDK2-5D-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 539,
+      "opis_dodatkowy_2": 430,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "69626002",
+    "sku": "OREDK2-2B-BC",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 534,
+      "opis_dodatkowy_2": 431,
+      "opis_dodatkowy_3": 704,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "69626003",
+    "sku": "OREDK8-1A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 534,
+      "opis_dodatkowy_2": 492,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "69626004",
+    "sku": "OREDK2-8A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 538,
+      "opis_dodatkowy_2": 184,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "69626067",
+    "sku": "OREDK2-8B-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 540,
+      "opis_dodatkowy_2": 184,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "71439754",
+    "sku": "OREDK2-1A-JB74",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 544,
+      "opis_dodatkowy_2": 176,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "71439755",
+    "sku": "OREDK2-1B-JB74",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 544,
+      "opis_dodatkowy_2": 176,
+      "opis_dodatkowy_3": 691,
+      "opis_dodatkowy_4": 346
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "71892705",
+    "sku": "OREDK6.1-1A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 481,
+      "opis_dodatkowy_2": 725,
+      "opis_dodatkowy_3": 605,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "71892706",
+    "sku": "OREDK6.1-1A-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 483,
+      "opis_dodatkowy_2": 725,
+      "opis_dodatkowy_3": 605,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "71892714",
+    "sku": "OREDK2-2B-BC-2",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 536,
+      "opis_dodatkowy_2": 431,
+      "opis_dodatkowy_3": 704,
+      "opis_dodatkowy_4": 319
+    },
+    "notes": [],
+    "oversize": []
+  },
+  {
+    "produkt_id": "71892715",
+    "sku": "DKQ-01-30",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 579,
+      "opis_dodatkowy_2": 3294,
+      "opis_dodatkowy_3": 337,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": [
+      "opis_dodatkowy_2:3294"
+    ]
+  },
+  {
+    "produkt_id": "71892716",
+    "sku": "DKQ-01-40",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 579,
+      "opis_dodatkowy_2": 3294,
+      "opis_dodatkowy_3": 337,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": [
+      "opis_dodatkowy_2:3294"
+    ]
+  },
+  {
+    "produkt_id": "71892717",
+    "sku": "DKQ-01-50",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 579,
+      "opis_dodatkowy_2": 3294,
+      "opis_dodatkowy_3": 337,
+      "opis_dodatkowy_4": 318
+    },
+    "notes": [],
+    "oversize": [
+      "opis_dodatkowy_2:3294"
+    ]
+  },
+  {
+    "produkt_id": "72648848",
+    "sku": "OREDK11-1A",
+    "lengths": {
+      "opis": 629,
+      "opis_dodatkowy_1": 537,
+      "opis_dodatkowy_2": 347,
+      "opis_dodatkowy_3": 575,
+      "opis_dodatkowy_4": 320
+    },
+    "notes": [],
+    "oversize": []
+  }
+]

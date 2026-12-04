@@ -1,0 +1,44 @@
+{
+  "operation": "description-apply-20261201-123420",
+  "applied": {
+    "products": 52,
+    "translations": 104,
+    "directory": "C:/Users/ZMIEN NAZWE 1/Desktop/Strony www/jusndesign/.work-publish/description-apply-20261201-123420",
+    "committed": true
+  },
+  "report": "C:\\xampp\\htdocs\\prestashop8\\produkty\\reports\\description-apply-20261201-123420",
+  "validation": {
+    "products": 52,
+    "translations": 104,
+    "exact_readback_matches": 104,
+    "database_updated": true,
+    "other_product_fields_changed": false,
+    "source_discrepancies_still_require_review": 19,
+    "validation": {
+      "pl": {
+        "date": "2026-12-01T11:34:22.944Z",
+        "source_products": 52,
+        "generated_products": 52,
+        "shop_verified_products": 52,
+        "shop_verification_available": true,
+        "pass_auto": 52,
+        "review": 0,
+        "fail": 0,
+        "total_issues": 0,
+        "semantic_validation_required": true
+      },
+      "en": {
+        "date": "2026-12-01T11:34:25.021Z",
+        "source_products": 52,
+        "generated_products": 52,
+        "shop_verified_products": 52,
+        "shop_verification_available": true,
+        "pass_auto": 52,
+        "review": 0,
+        "fail": 0,
+        "total_issues": 0,
+        "semantic_validation_required": true
+      }
+    }
+  }
+}

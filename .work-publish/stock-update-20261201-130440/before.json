@@ -1,0 +1,886 @@
+{
+    "TD-RT9-1": {
+        "id_product": 308,
+        "stock": {
+            "id_stock_available": "308",
+            "id_product": "308",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 1
+    },
+    "TD-DM-3": {
+        "id_product": 309,
+        "stock": {
+            "id_stock_available": "309",
+            "id_product": "309",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 10
+    },
+    "TD-DM-2": {
+        "id_product": 310,
+        "stock": {
+            "id_stock_available": "310",
+            "id_product": "310",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 2
+    },
+    "TD-LR-90": {
+        "id_product": 311,
+        "stock": {
+            "id_stock_available": "311",
+            "id_product": "311",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-SJ-5": {
+        "id_product": 312,
+        "stock": {
+            "id_stock_available": "312",
+            "id_product": "312",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 10
+    },
+    "TD-SJ-4": {
+        "id_product": 313,
+        "stock": {
+            "id_stock_available": "313",
+            "id_product": "313",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-TTU-2R": {
+        "id_product": 314,
+        "stock": {
+            "id_stock_available": "314",
+            "id_product": "314",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-SJ-60-3": {
+        "id_product": 315,
+        "stock": {
+            "id_stock_available": "315",
+            "id_product": "315",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-SJ-60-2": {
+        "id_product": 316,
+        "stock": {
+            "id_stock_available": "316",
+            "id_product": "316",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 10
+    },
+    "TD-GJT-1": {
+        "id_product": 317,
+        "stock": {
+            "id_stock_available": "317",
+            "id_product": "317",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 2
+    },
+    "TD-JCT9": {
+        "id_product": 318,
+        "stock": {
+            "id_stock_available": "318",
+            "id_product": "318",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 1
+    },
+    "TD-NP-75-1": {
+        "id_product": 319,
+        "stock": {
+            "id_stock_available": "319",
+            "id_product": "319",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 4
+    },
+    "TD-250R-1": {
+        "id_product": 320,
+        "stock": {
+            "id_stock_available": "320",
+            "id_product": "320",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 2
+    },
+    "TD-AM22-1R": {
+        "id_product": 321,
+        "stock": {
+            "id_stock_available": "321",
+            "id_product": "321",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 4
+    },
+    "TD-DR-1": {
+        "id_product": 322,
+        "stock": {
+            "id_stock_available": "322",
+            "id_product": "322",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 1
+    },
+    "TD-SJ-3": {
+        "id_product": 323,
+        "stock": {
+            "id_stock_available": "323",
+            "id_product": "323",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 10
+    },
+    "TD-DM-1": {
+        "id_product": 324,
+        "stock": {
+            "id_stock_available": "324",
+            "id_product": "324",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 10
+    },
+    "TD-RP8-1": {
+        "id_product": 325,
+        "stock": {
+            "id_stock_available": "325",
+            "id_product": "325",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 20
+    },
+    "TD-SJ-40-1": {
+        "id_product": 326,
+        "stock": {
+            "id_stock_available": "326",
+            "id_product": "326",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 4
+    },
+    "TD-78-1R": {
+        "id_product": 327,
+        "stock": {
+            "id_stock_available": "327",
+            "id_product": "327",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 3
+    },
+    "TD-SJ-40-2": {
+        "id_product": 328,
+        "stock": {
+            "id_stock_available": "328",
+            "id_product": "328",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 2
+    },
+    "TD-SJ-40-2.1": {
+        "id_product": 329,
+        "stock": {
+            "id_stock_available": "329",
+            "id_product": "329",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 3
+    },
+    "TD-TLC80-1R": {
+        "id_product": 330,
+        "stock": {
+            "id_stock_available": "330",
+            "id_product": "330",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-AM20-1R": {
+        "id_product": 331,
+        "stock": {
+            "id_stock_available": "331",
+            "id_product": "331",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 2
+    },
+    "TD-NP-100-1R": {
+        "id_product": 332,
+        "stock": {
+            "id_stock_available": "332",
+            "id_product": "332",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-LC100-1D": {
+        "id_product": 333,
+        "stock": {
+            "id_stock_available": "333",
+            "id_product": "333",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 4
+    },
+    "TD-LC100-1B": {
+        "id_product": 334,
+        "stock": {
+            "id_stock_available": "334",
+            "id_product": "334",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 4
+    },
+    "TD-LC300-1R": {
+        "id_product": 335,
+        "stock": {
+            "id_stock_available": "335",
+            "id_product": "335",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 1
+    },
+    "TD-LC200-1R": {
+        "id_product": 336,
+        "stock": {
+            "id_stock_available": "336",
+            "id_product": "336",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 0
+    },
+    "TD-L200RAL-1R": {
+        "id_product": 337,
+        "stock": {
+            "id_stock_available": "337",
+            "id_product": "337",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 0
+    },
+    "TD-TTU-1R": {
+        "id_product": 338,
+        "stock": {
+            "id_stock_available": "338",
+            "id_product": "338",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 0
+    },
+    "TD-TLC90-1R": {
+        "id_product": 339,
+        "stock": {
+            "id_stock_available": "339",
+            "id_product": "339",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 4
+    },
+    "TD-MP-40-1": {
+        "id_product": 340,
+        "stock": {
+            "id_stock_available": "340",
+            "id_product": "340",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 9
+    },
+    "TD-MP-40-1R": {
+        "id_product": 341,
+        "stock": {
+            "id_stock_available": "341",
+            "id_product": "341",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 9
+    },
+    "TD-NP300R-1": {
+        "id_product": 342,
+        "stock": {
+            "id_stock_available": "342",
+            "id_product": "342",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-NP300-1": {
+        "id_product": 343,
+        "stock": {
+            "id_stock_available": "343",
+            "id_product": "343",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-D40-1": {
+        "id_product": 344,
+        "stock": {
+            "id_stock_available": "344",
+            "id_product": "344",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 0
+    },
+    "TD-JLR-1": {
+        "id_product": 345,
+        "stock": {
+            "id_stock_available": "345",
+            "id_product": "345",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 2
+    },
+    "TD-JK-1": {
+        "id_product": 346,
+        "stock": {
+            "id_stock_available": "346",
+            "id_product": "346",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 3
+    },
+    "TD-NP-50R-1": {
+        "id_product": 347,
+        "stock": {
+            "id_stock_available": "347",
+            "id_product": "347",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-NP-50-1": {
+        "id_product": 348,
+        "stock": {
+            "id_stock_available": "348",
+            "id_product": "348",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 9
+    },
+    "TD-NP-125-1": {
+        "id_product": 349,
+        "stock": {
+            "id_stock_available": "349",
+            "id_product": "349",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 4
+    },
+    "TD-THRR-1": {
+        "id_product": 350,
+        "stock": {
+            "id_stock_available": "350",
+            "id_product": "350",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 3
+    },
+    "TD-THR-1": {
+        "id_product": 351,
+        "stock": {
+            "id_stock_available": "351",
+            "id_product": "351",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-THVR-1": {
+        "id_product": 352,
+        "stock": {
+            "id_stock_available": "352",
+            "id_product": "352",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-THV-1": {
+        "id_product": 353,
+        "stock": {
+            "id_stock_available": "353",
+            "id_product": "353",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-150R-1": {
+        "id_product": 354,
+        "stock": {
+            "id_stock_available": "354",
+            "id_product": "354",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 1
+    },
+    "TD-150-1": {
+        "id_product": 355,
+        "stock": {
+            "id_stock_available": "355",
+            "id_product": "355",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 5
+    },
+    "TD-120R-1": {
+        "id_product": 356,
+        "stock": {
+            "id_stock_available": "356",
+            "id_product": "356",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 6
+    },
+    "TD-120-1": {
+        "id_product": 357,
+        "stock": {
+            "id_stock_available": "357",
+            "id_product": "357",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 1
+    },
+    "TD-SJ-60-1": {
+        "id_product": 358,
+        "stock": {
+            "id_stock_available": "358",
+            "id_product": "358",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 1
+    },
+    "TD-SJ-80-1": {
+        "id_product": 359,
+        "stock": {
+            "id_stock_available": "359",
+            "id_product": "359",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "physical_quantity": "0",
+            "reserved_quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        "target": 14
+    }
+}

@@ -1,0 +1,1944 @@
+{
+    "target": "http://localhost/prestashop8/",
+    "source_rows": 122,
+    "imported": 122,
+    "total_products": 306,
+    "language_en": 2,
+    "normalized": [
+        {
+            "reference": "TDBH-402",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TDBH-300",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-095/01-LH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-095/01-LH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/3-RH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/3-RH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/3-RH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/3-RH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-019",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-002-RH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-011",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-011",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-011",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-011",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-095/02-LH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-095/02-LH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-095/02-LH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-095/02-LH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-095/02-RH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-095/02-RH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-095/02-RH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-095/02-RH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-150/04-LH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-150/04-LH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-150/04-LH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-150/04-LH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-150/04-RH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-150/04-RH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-150/04-RH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-150/04-RH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/04-LH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/04-LH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/04-LH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/04-LH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/04-RH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/04-RH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/04-RH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/04-RH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/02-LH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/02-LH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/02-LH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/02-LH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/02-RH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/02-RH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/02-RH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-027/02-RH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-006",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-006",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-006",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-006",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-004-LH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-004-LH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-004-LH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-004-LH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-004-RH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-004-RH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-004-RH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-004-RH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "MIT-050/01",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "MIT-050/01",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "MIT-050/01",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "MIT-050/01",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "HOL-002",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "HOL-002",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "HOL-002",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "HOL-002",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-001-LH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-001-LH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-001-LH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-001-LH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "ISU-002",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "ISU-002",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "ISU-002",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "ISU-002",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-001-RH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-001-RH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-001-RH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FOR-001-RH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "MAZ-001-LH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "MAZ-001-LH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "MAZ-001-LH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "MAZ-001-LH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "MAZ-001-RH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "MAZ-001-RH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "MAZ-001-RH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "MAZ-001-RH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-120/02-LH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-120/02-LH",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-120/02-LH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-120/02-LH",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-120/02-RH",
+            "field": "description_short",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TOY-120/02-RH",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM401347",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM401347",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM403016",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM403016",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM403044",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM403044",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM403044",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BMX3041",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BMX3041",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BMX1111/2",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BMX1111/2",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BMX1111/2",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC31013",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC31013",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC31013",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC31003",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC31003",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC31003",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM403035",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM403035",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM401382",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM401382",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC41232",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC41232",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC41232",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC41206/3",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC41206/3",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC41206/3",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM404934",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM404934",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM401254",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM401254",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TDR1103",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TDR1103",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "TDR1103",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC41047/3",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC41047/3",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC41047/3",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC42052B",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC42052B",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "FC42052B",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM404730",
+            "field": "description_short",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM404730",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM404730",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM401255",
+            "field": "description",
+            "lang": "pl",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "BM401255",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        },
+        {
+            "reference": "4WTB-1610/BKT",
+            "field": "description",
+            "lang": "en",
+            "reason": "HTML purifier / whitespace"
+        }
+    ],
+    "errors": [],
+    "products": [
+        {
+            "source_id": 3054,
+            "local_id": 186,
+            "reference": "TDUB-039",
+            "name": "Strzemiona resorów – Ford Ranger",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 3053,
+            "local_id": 187,
+            "reference": "TDUB-005",
+            "name": "Strzemiona resorów – Nissan Navara NP 300 / VW Amarok",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 3052,
+            "local_id": 188,
+            "reference": "TDGP-669",
+            "name": "Smarowalne sworznie tylnych resorów – Nissan Navara D21 D22",
+            "category_id": 14,
+            "active": 0,
+            "price": 284.55
+        },
+        {
+            "source_id": 3050,
+            "local_id": 189,
+            "reference": "TDC1138",
+            "name": "Sprężyny tył Toyota LC250",
+            "category_id": 12,
+            "active": 0,
+            "price": 1056.91
+        },
+        {
+            "source_id": 3049,
+            "local_id": 190,
+            "reference": "TDC732/4",
+            "name": "Sprężyny tył Nissan Patrol +100mm",
+            "category_id": 12,
+            "active": 0,
+            "price": 1096.75
+        },
+        {
+            "source_id": 3048,
+            "local_id": 191,
+            "reference": "TDC1004",
+            "name": "Sprężyny tył 2019+ Suzuki Jimny +60mm",
+            "category_id": 12,
+            "active": 0,
+            "price": 813.01
+        },
+        {
+            "source_id": 3047,
+            "local_id": 192,
+            "reference": "TDC960HL",
+            "name": "Sprężyny przód Toyota LC 78 + 50mm",
+            "category_id": 12,
+            "active": 0,
+            "price": 837.4
+        },
+        {
+            "source_id": 3046,
+            "local_id": 193,
+            "reference": "TDC1001",
+            "name": "Sprężyny przód 2019+ Suzuki Jimny +60mm",
+            "category_id": 12,
+            "active": 0,
+            "price": 813.01
+        },
+        {
+            "source_id": 3045,
+            "local_id": 194,
+            "reference": "TDC110HL",
+            "name": "Sprężyny przód VW Amarok 2010+",
+            "category_id": 12,
+            "active": 0,
+            "price": 845.53
+        },
+        {
+            "source_id": 3043,
+            "local_id": 195,
+            "reference": "TDC961L",
+            "name": "Sprężyny tył Toyota LC78 + 50mm",
+            "category_id": 12,
+            "active": 0,
+            "price": 756.1
+        },
+        {
+            "source_id": 3041,
+            "local_id": 196,
+            "reference": "TDC1059",
+            "name": "Sprężyny tył Toyota LC 300",
+            "category_id": 12,
+            "active": 0,
+            "price": 878.05
+        },
+        {
+            "source_id": 3040,
+            "local_id": 197,
+            "reference": "TDC949L",
+            "name": "Sprężyny tył Toyota LC 100 +25mm",
+            "category_id": 12,
+            "active": 0,
+            "price": 837.4
+        },
+        {
+            "source_id": 3039,
+            "local_id": 198,
+            "reference": "TDC732/4H",
+            "name": "Sprężyny tył Nissan Patrol +100mm",
+            "category_id": 12,
+            "active": 0,
+            "price": 1096.75
+        },
+        {
+            "source_id": 3038,
+            "local_id": 199,
+            "reference": "TDC1005",
+            "name": "Sprężyny tył Suzuki Jimny 2018+ lift +80mm",
+            "category_id": 12,
+            "active": 0,
+            "price": 813.01
+        },
+        {
+            "source_id": 3037,
+            "local_id": 200,
+            "reference": "TDC1108",
+            "name": "Sprężyny tył +40mm Suzuki Jimny 5 drzwi",
+            "category_id": 12,
+            "active": 0,
+            "price": 813.01
+        },
+        {
+            "source_id": 3036,
+            "local_id": 201,
+            "reference": "TDC948HL",
+            "name": "Sprężyny tył Toyota 80/105",
+            "category_id": 12,
+            "active": 0,
+            "price": 894.31
+        },
+        {
+            "source_id": 3035,
+            "local_id": 202,
+            "reference": "TDC949HL",
+            "name": "Sprężyny tył Toyota LC 80/105 +50mm",
+            "category_id": 12,
+            "active": 0,
+            "price": 1243.9
+        },
+        {
+            "source_id": 3034,
+            "local_id": 203,
+            "reference": "TDC635S",
+            "name": "Sprężyny tył Mitsubishi Pajero OEM 0-300kg",
+            "category_id": 12,
+            "active": 0,
+            "price": 1016.26
+        },
+        {
+            "source_id": 3033,
+            "local_id": 204,
+            "reference": "TDC635H",
+            "name": "Sprężyny tył Mitsubishi Pajero +40mm 300kg+",
+            "category_id": 10,
+            "active": 0,
+            "price": 1016.26
+        },
+        {
+            "source_id": 3032,
+            "local_id": 205,
+            "reference": "TDC1126",
+            "name": "Sprężyny tył Ineos Grenadier +50mm 300kg+",
+            "category_id": 12,
+            "active": 0,
+            "price": 1300.81
+        },
+        {
+            "source_id": 3031,
+            "local_id": 206,
+            "reference": "TDC1107",
+            "name": "Sprężyny przód+40mm Suzuki Jimny 5 drzwi",
+            "category_id": 12,
+            "active": 0,
+            "price": 813.01
+        },
+        {
+            "source_id": 3030,
+            "local_id": 207,
+            "reference": "TDC120HL",
+            "name": "Sprężyny przód VW Amarok V6",
+            "category_id": 12,
+            "active": 0,
+            "price": 845.53
+        },
+        {
+            "source_id": 3029,
+            "local_id": 208,
+            "reference": "TDC734/4H",
+            "name": "Sprężyny przód Nissan Patrol +100mm",
+            "category_id": 12,
+            "active": 0,
+            "price": 1096.75
+        },
+        {
+            "source_id": 3028,
+            "local_id": 209,
+            "reference": "TDC1065",
+            "name": "Sprężyny przód Ford Ranger / VW Amarok",
+            "category_id": 12,
+            "active": 0,
+            "price": 853.66
+        },
+        {
+            "source_id": 3027,
+            "local_id": 210,
+            "reference": "TDC974HH",
+            "name": "Sprężyny przód Toyota LC 150 +40mm ciężki",
+            "category_id": 12,
+            "active": 0,
+            "price": 886.18
+        },
+        {
+            "source_id": 3026,
+            "local_id": 211,
+            "reference": "TDC983",
+            "name": "Sprężyna przód  Toyota Hilux/Fortuner 15-On",
+            "category_id": 12,
+            "active": 0,
+            "price": 894.31
+        },
+        {
+            "source_id": 3025,
+            "local_id": 212,
+            "reference": "TDC734/3",
+            "name": "Sprężyny przód Nissan Patrol lift 75mm",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 3024,
+            "local_id": 213,
+            "reference": "TDC734/5H",
+            "name": "Sprężyny przód Nissan Patrol lift 125mm",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 3023,
+            "local_id": 214,
+            "reference": "T81LL",
+            "name": "Resor piórowy Toyota Hilux Revo +500kg",
+            "category_id": 12,
+            "active": 0,
+            "price": 1138.21
+        },
+        {
+            "source_id": 3022,
+            "local_id": 215,
+            "reference": "T81L",
+            "name": "Resor piórowy Toyota Hilux Revo +300kg",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 3021,
+            "local_id": 216,
+            "reference": "FS214C",
+            "name": "Resor piórowy Holdeb Colorado / Isuzu D-Max",
+            "category_id": 12,
+            "active": 0,
+            "price": 1097.56
+        },
+        {
+            "source_id": 3020,
+            "local_id": 217,
+            "reference": "FS369C",
+            "name": "Resor piórowy Ford Ranger / VW Amarok 2022+",
+            "category_id": 12,
+            "active": 0,
+            "price": 1097.56
+        },
+        {
+            "source_id": 3019,
+            "local_id": 218,
+            "reference": "FS369L",
+            "name": "Resor piórowy Ford Ranger +300kg",
+            "category_id": 12,
+            "active": 0,
+            "price": 1260.16
+        },
+        {
+            "source_id": 3018,
+            "local_id": 219,
+            "reference": "FS710M",
+            "name": "Resor piórowy",
+            "category_id": 12,
+            "active": 0,
+            "price": 1292.68
+        },
+        {
+            "source_id": 3017,
+            "local_id": 220,
+            "reference": "FS215C",
+            "name": "Resor piórowy",
+            "category_id": 12,
+            "active": 0,
+            "price": 1097.56
+        },
+        {
+            "source_id": 3016,
+            "local_id": 221,
+            "reference": "T88C",
+            "name": "Resor piórowy Ford / VW Ranger / Amarok 2022",
+            "category_id": 12,
+            "active": 0,
+            "price": 1089.43
+        },
+        {
+            "source_id": 3015,
+            "local_id": 222,
+            "reference": "T63-RH",
+            "name": "Resor piórowy Nissan Navara D22 0 - 300kg 40mm",
+            "category_id": 12,
+            "active": 0,
+            "price": 1260.16
+        },
+        {
+            "source_id": 3014,
+            "local_id": 223,
+            "reference": "T63-LH",
+            "name": "Resor piórowy Nissan Navara D22 0 - 300kg 40mm",
+            "category_id": 12,
+            "active": 0,
+            "price": 1260.16
+        },
+        {
+            "source_id": 3013,
+            "local_id": 224,
+            "reference": "FS214L",
+            "name": "Resor piórowy Isuzu / Mazda Colorado / D-Max / BT50",
+            "category_id": 12,
+            "active": 0,
+            "price": 1260.16
+        },
+        {
+            "source_id": 3012,
+            "local_id": 225,
+            "reference": "TDBH-402",
+            "name": "Przedłużone przewody hamulcowe w oplocie – Suzuki Jimny 2019+",
+            "category_id": 14,
+            "active": 0,
+            "price": 650.41
+        },
+        {
+            "source_id": 3011,
+            "local_id": 226,
+            "reference": "TDBH-300",
+            "name": "Przedłużone przednie przewody hamulcowe – Toyota LC 80 z ABS",
+            "category_id": 14,
+            "active": 0,
+            "price": 666.67
+        },
+        {
+            "source_id": 3010,
+            "local_id": 227,
+            "reference": "TDBH-403",
+            "name": "Przedłużony tylny przewód hamulcowy – Suzuki Jimny JB74",
+            "category_id": 14,
+            "active": 0,
+            "price": 650.41
+        },
+        {
+            "source_id": 3009,
+            "local_id": 228,
+            "reference": "TDBH-401",
+            "name": "Przedłużone przewody hamulcowe Suzuki Jimny 2018+",
+            "category_id": 14,
+            "active": 0,
+            "price": 731.71
+        },
+        {
+            "source_id": 3008,
+            "local_id": 229,
+            "reference": "TDBH-199",
+            "name": "Przedłużony tylny przewód hamulcowy – Suzuki Jimny JB74",
+            "category_id": 14,
+            "active": 0,
+            "price": 243.9
+        },
+        {
+            "source_id": 3007,
+            "local_id": 230,
+            "reference": "TDUK-084",
+            "name": "Dystanse przednich sprężyn 20 mm – Suzuki Jimny JB74",
+            "category_id": 14,
+            "active": 0,
+            "price": 284.55
+        },
+        {
+            "source_id": 3006,
+            "local_id": 231,
+            "reference": "TOY-095/01-LH",
+            "name": "Kolumna zawieszenia Toyota LC95",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 3005,
+            "local_id": 232,
+            "reference": "TOY-095/01-RH",
+            "name": "Kolumna zawieszenia Toyota LC95",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 3004,
+            "local_id": 233,
+            "reference": "TDUK-072",
+            "name": "Komplet poliuretanowych tulei resorów Volkswagen Amarok 2010 on",
+            "category_id": 14,
+            "active": 0,
+            "price": 422.76
+        },
+        {
+            "source_id": 3002,
+            "local_id": 234,
+            "reference": "TOY-027/3-RH",
+            "name": "Kolumna zawieszenia +40mm Toyota Hilux 2015+",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 3001,
+            "local_id": 235,
+            "reference": "PRO1014",
+            "name": "Kolumna zawieszenia ze zbiornikiem Toyota Hilux RH",
+            "category_id": 15,
+            "active": 0,
+            "price": 4390.24
+        },
+        {
+            "source_id": 3000,
+            "local_id": 236,
+            "reference": "TOY-200/08",
+            "name": "Kolumna zawieszenia z regulacją Toyota LC200",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 2999,
+            "local_id": 237,
+            "reference": "TOY-026/02-LH",
+            "name": "Kolumna zawieszenia z regulacją Toyota Hilux (lewa)",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 2998,
+            "local_id": 238,
+            "reference": "TOY-026/02-RH",
+            "name": "Kolumna zawieszenia z regulacją Toyota Hilux (prawa)",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 2997,
+            "local_id": 239,
+            "reference": "TOY-019",
+            "name": "Kolumna zawieszenia z regulacją przód Toyota LC250",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 2996,
+            "local_id": 240,
+            "reference": "TOY-020",
+            "name": "Kolumna zawieszenia z regulacją przód Toyota LC250",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 2995,
+            "local_id": 241,
+            "reference": "HOL-005",
+            "name": "Kolumna zawieszenia z regulacją Holden Colorado / Isuzu D-Max",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 2994,
+            "local_id": 242,
+            "reference": "FOR-002-RH",
+            "name": "Kolumna zawieszenia z regulacją Ford Ranger PXIII RH",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 2993,
+            "local_id": 243,
+            "reference": "FOR-011",
+            "name": "Kolumna zawieszenia VW Amarok/Ford Ranger 2022+",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2992,
+            "local_id": 244,
+            "reference": "TOY-095/02-LH",
+            "name": "Kolumna zawieszenia Toyota LC95 + 40mm",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2991,
+            "local_id": 245,
+            "reference": "TOY-095/02-RH",
+            "name": "Kolumna zawieszenia Toyota LC95 + 40mm",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2990,
+            "local_id": 246,
+            "reference": "TOY-150/04-LH",
+            "name": "Kolumna zawieszenia Toyota LC150 / FJ Cruiser + 40mm",
+            "category_id": 15,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 2989,
+            "local_id": 247,
+            "reference": "TOY-150/04-RH",
+            "name": "Kolumna zawieszenia Toyota LC150 / FJ Cruiser + 40mm",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2988,
+            "local_id": 248,
+            "reference": "TOY-027/04-LH",
+            "name": "Kolumna zawieszenia +40mm Toyota Hilux 2015+",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2987,
+            "local_id": 249,
+            "reference": "TOY-027/04-RH",
+            "name": "Kolumna zawieszenia +40mm Toyota Hilux 2015+",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2985,
+            "local_id": 250,
+            "reference": "TOY-027/02-LH",
+            "name": "Kolumna zawieszenia przód Toyota Hilux",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2984,
+            "local_id": 251,
+            "reference": "TOY-027/02-RH",
+            "name": "Kolumna zawieszenia przód Toyota Hilux",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2983,
+            "local_id": 252,
+            "reference": "TOY-006",
+            "name": "Kolumna zawieszenia przód Toyota LC300 (45mm)",
+            "category_id": 15,
+            "active": 0,
+            "price": 1951.22
+        },
+        {
+            "source_id": 2982,
+            "local_id": 253,
+            "reference": "FOR-004-LH",
+            "name": "Kolumna zawieszenia przód Ford Ranger",
+            "category_id": 15,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 2981,
+            "local_id": 254,
+            "reference": "FOR-004-RH",
+            "name": "Kolumna zawieszenia przód Ford Ranger",
+            "category_id": 15,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 2980,
+            "local_id": 255,
+            "reference": "MIT-050/01",
+            "name": "Kolumna zawieszenia kompletna",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2979,
+            "local_id": 256,
+            "reference": "HOL-002",
+            "name": "Kolumna zawieszenia Isuzu D-Max +40mm",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2978,
+            "local_id": 257,
+            "reference": "FOR-001-LH",
+            "name": "Kolumna zawieszenia Ford Ranger PXIII",
+            "category_id": 15,
+            "active": 0,
+            "price": 1837.4
+        },
+        {
+            "source_id": 2977,
+            "local_id": 258,
+            "reference": "ISU-002",
+            "name": "Kolumna zawieszenia Isuzu D-max / Mazda BT-50",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2976,
+            "local_id": 259,
+            "reference": "FOR-001-RH",
+            "name": "Kolumna zawieszenia Ford Ranger PXIII",
+            "category_id": 15,
+            "active": 0,
+            "price": 1837.4
+        },
+        {
+            "source_id": 2975,
+            "local_id": 260,
+            "reference": "MAZ-001-LH",
+            "name": "Kolumna zawieszenia Ford Ranger PXI",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2974,
+            "local_id": 261,
+            "reference": "MAZ-001-RH",
+            "name": "Kolumna zawieszenia Ford Ranger PXI",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2973,
+            "local_id": 262,
+            "reference": "TOY-120/02-LH",
+            "name": "Kolumna zawieszenia",
+            "category_id": 15,
+            "active": 0,
+            "price": 1707.32
+        },
+        {
+            "source_id": 2972,
+            "local_id": 263,
+            "reference": "TOY-120/02-RH",
+            "name": "Kolumna zawieszenia",
+            "category_id": 10,
+            "active": 0,
+            "price": 0
+        },
+        {
+            "source_id": 2971,
+            "local_id": 264,
+            "reference": "TDSP-004/2",
+            "name": "Zestaw dystansów układu przeniesienia napędu Nissan Patrol Y60 Y61",
+            "category_id": 14,
+            "active": 0,
+            "price": 430.89
+        },
+        {
+            "source_id": 2970,
+            "local_id": 265,
+            "reference": "TDSP-007",
+            "name": "Dystanse podpory wału Ford Ranger PX / Mazda BT-50",
+            "category_id": 14,
+            "active": 0,
+            "price": 243.9
+        },
+        {
+            "source_id": 2969,
+            "local_id": 266,
+            "reference": "TDSP-031",
+            "name": "Dystans regulacji świateł Ford Ranger / VW Amarok",
+            "category_id": 14,
+            "active": 0,
+            "price": 121.95
+        },
+        {
+            "source_id": 2968,
+            "local_id": 267,
+            "reference": "TDSP-030",
+            "name": "Dystanse podpory wału VW Amarok 2022+",
+            "category_id": 14,
+            "active": 0,
+            "price": 113.82
+        },
+        {
+            "source_id": 2967,
+            "local_id": 268,
+            "reference": "TDSK-021",
+            "name": "Uchwyt relokacji hamulca ręcznego Isuzu D- Max / Mazda BT50",
+            "category_id": 14,
+            "active": 0,
+            "price": 97.56
+        },
+        {
+            "source_id": 2965,
+            "local_id": 269,
+            "reference": "4WTB-1446",
+            "name": "Drążki skrętne Nissan Navara D21 D22",
+            "category_id": 12,
+            "active": 0,
+            "price": 1138.21
+        },
+        {
+            "source_id": 2964,
+            "local_id": 270,
+            "reference": "TDPR-003",
+            "name": "Regulowany Drążek Panharda tył Toyota LC100 ( IFS)",
+            "category_id": 13,
+            "active": 0,
+            "price": 910.57
+        },
+        {
+            "source_id": 2963,
+            "local_id": 271,
+            "reference": "TDPR-025",
+            "name": "Regulowany Drążek Panharda przedni – Toyota LC 70",
+            "category_id": 13,
+            "active": 0,
+            "price": 959.35
+        },
+        {
+            "source_id": 2961,
+            "local_id": 272,
+            "reference": "ADJ300/40A",
+            "name": "Tuleje dolnego mocowania amortyzatora Toyota Hilux",
+            "category_id": 14,
+            "active": 0,
+            "price": 69.92
+        },
+        {
+            "source_id": 2958,
+            "local_id": 273,
+            "reference": "BM401347",
+            "name": "Amortyzator tył z regulacją Nissan Pathfinder",
+            "category_id": 11,
+            "active": 0,
+            "price": 658.54
+        },
+        {
+            "source_id": 2955,
+            "local_id": 274,
+            "reference": "BM403016",
+            "name": "Amortyzator tył z regulacją Toyota Forruner",
+            "category_id": 11,
+            "active": 0,
+            "price": 658.54
+        },
+        {
+            "source_id": 2953,
+            "local_id": 275,
+            "reference": "BM403044",
+            "name": "Amortyzator tył z regulacją VW Amarok / Ford Ranger T6 P703",
+            "category_id": 11,
+            "active": 0,
+            "price": 658.54
+        },
+        {
+            "source_id": 2952,
+            "local_id": 276,
+            "reference": "BMX3041",
+            "name": "Amortyzator tył z regulacją Toyota LC300",
+            "category_id": 11,
+            "active": 0,
+            "price": 975.61
+        },
+        {
+            "source_id": 2951,
+            "local_id": 277,
+            "reference": "BMX1111/2",
+            "name": "Amortyzator tył z regulacją Toyota 80/100 lift 2\"",
+            "category_id": 11,
+            "active": 0,
+            "price": 894.31
+        },
+        {
+            "source_id": 2950,
+            "local_id": 278,
+            "reference": "FC31013",
+            "name": "Amortyzator tył Suzuki Jimny JB74 (5 os) +40mm",
+            "category_id": 11,
+            "active": 0,
+            "price": 487.8
+        },
+        {
+            "source_id": 2949,
+            "local_id": 279,
+            "reference": "FC31003",
+            "name": "Amortyzator tył Suzuki Jimny +60/80mm",
+            "category_id": 11,
+            "active": 0,
+            "price": 487.8
+        },
+        {
+            "source_id": 2948,
+            "local_id": 280,
+            "reference": "BM403035",
+            "name": "Amortyzator z regulacją tył Isuzu D-max 2021+",
+            "category_id": 11,
+            "active": 0,
+            "price": 658.54
+        },
+        {
+            "source_id": 2947,
+            "local_id": 281,
+            "reference": "BM401382",
+            "name": "Amortyzator z regulacją tył Isuzu - Dmax / Nissan Navara",
+            "category_id": 11,
+            "active": 0,
+            "price": 658.54
+        },
+        {
+            "source_id": 2946,
+            "local_id": 282,
+            "reference": "FC41232",
+            "name": "Amortyzator tył Ford Ranger",
+            "category_id": 11,
+            "active": 0,
+            "price": 731.71
+        },
+        {
+            "source_id": 2945,
+            "local_id": 283,
+            "reference": "FC41206/3",
+            "name": "Amortyzator tył Nissan Patrol Y61 (2000-2009) lift +75mm",
+            "category_id": 11,
+            "active": 0,
+            "price": 609.76
+        },
+        {
+            "source_id": 2942,
+            "local_id": 284,
+            "reference": "SS5617-P/S",
+            "name": "Amortyzator skrętu RTC Nissan Patrol GU",
+            "category_id": 13,
+            "active": 0,
+            "price": 943.09
+        },
+        {
+            "source_id": 2941,
+            "local_id": 285,
+            "reference": "BM404934",
+            "name": "Amortyzator z regulacją przód VW Amarok / Ford Ranger T6 P703",
+            "category_id": 11,
+            "active": 0,
+            "price": 943.09
+        },
+        {
+            "source_id": 2940,
+            "local_id": 286,
+            "reference": "BM401254",
+            "name": "Amortyzator z regulacją przód Toyota LC78",
+            "category_id": 11,
+            "active": 0,
+            "price": 658.54
+        },
+        {
+            "source_id": 2939,
+            "local_id": 287,
+            "reference": "TDR1103",
+            "name": "Amortyzator przód ralph Toyota LC100 ( IFS)",
+            "category_id": 11,
+            "active": 0,
+            "price": 833.33
+        },
+        {
+            "source_id": 2938,
+            "local_id": 288,
+            "reference": "FC41047/3",
+            "name": "Amortyzator przód Nissan Patrol  +75mm",
+            "category_id": 11,
+            "active": 0,
+            "price": 609.76
+        },
+        {
+            "source_id": 2937,
+            "local_id": 289,
+            "reference": "FC42052B",
+            "name": "Amortyzator przód Nissan Navara D21/D22",
+            "category_id": 11,
+            "active": 0,
+            "price": 585.37
+        },
+        {
+            "source_id": 2936,
+            "local_id": 290,
+            "reference": "BM404730",
+            "name": "Amortyzator z regulacją przód VW Amarok",
+            "category_id": 11,
+            "active": 0,
+            "price": 975.61
+        },
+        {
+            "source_id": 2935,
+            "local_id": 291,
+            "reference": "BM401255",
+            "name": "Amortyzator z regulacją tył Toyota LC78",
+            "category_id": 11,
+            "active": 0,
+            "price": 658.54
+        },
+        {
+            "source_id": 2934,
+            "local_id": 292,
+            "reference": "TDUK-007",
+            "name": "Komplet poliuretanowych tulei resorów - Nissan Navara D21 D22",
+            "category_id": 14,
+            "active": 0,
+            "price": 365.85
+        },
+        {
+            "source_id": 2933,
+            "local_id": 293,
+            "reference": "TDUK-030",
+            "name": "Komplet poliuretanowych tulei resorów (przód) Suzuki Jimny",
+            "category_id": 14,
+            "active": 0,
+            "price": 142.28
+        },
+        {
+            "source_id": 2932,
+            "local_id": 294,
+            "reference": "TDUK-043",
+            "name": "Komplet poliuretanowych tulei resorów (przód) Toyota LC",
+            "category_id": 14,
+            "active": 0,
+            "price": 174.8
+        },
+        {
+            "source_id": 2931,
+            "local_id": 295,
+            "reference": "TDUK-031",
+            "name": "Komplet poliuretanowych tulei resorów (przód) Suzuki Jimny",
+            "category_id": 14,
+            "active": 0,
+            "price": 142.28
+        },
+        {
+            "source_id": 2930,
+            "local_id": 296,
+            "reference": "TDUK-047",
+            "name": "Komplet poliuretanowych tulei resorów (tył) Toyota LC 80/105",
+            "category_id": 14,
+            "active": 0,
+            "price": 174.8
+        },
+        {
+            "source_id": 2929,
+            "local_id": 297,
+            "reference": "TDUK-071",
+            "name": "Komplet poliuretanowych tulei resorów Isuzu D-Max / Holden Colorado",
+            "category_id": 14,
+            "active": 0,
+            "price": 528.46
+        },
+        {
+            "source_id": 2928,
+            "local_id": 298,
+            "reference": "TDUK-085",
+            "name": "Komplet poliuretanowych tulei resorów Isuzu D-Max / Mazda BT50",
+            "category_id": 14,
+            "active": 0,
+            "price": 447.15
+        },
+        {
+            "source_id": 2927,
+            "local_id": 299,
+            "reference": "TDUK-070",
+            "name": "Komplet poliuretanowych tulei resorów Ford Ranger",
+            "category_id": 14,
+            "active": 0,
+            "price": 528.46
+        },
+        {
+            "source_id": 2926,
+            "local_id": 300,
+            "reference": "TDGS-390",
+            "name": "Smarowalne wieszaki resorów Ford Ranger / Mazda BT50 / VW Amarok",
+            "category_id": 14,
+            "active": 0,
+            "price": 308.94
+        },
+        {
+            "source_id": 2925,
+            "local_id": 301,
+            "reference": "TDGS-391",
+            "name": "Smarowalne wieszaki resora Isuzu D-Max",
+            "category_id": 14,
+            "active": 0,
+            "price": 308.94
+        },
+        {
+            "source_id": 2924,
+            "local_id": 302,
+            "reference": "TDGS-902",
+            "name": "Smarowalne wieszaki resora Isuzu D-Max / Mazda BT50",
+            "category_id": 14,
+            "active": 0,
+            "price": 325.2
+        },
+        {
+            "source_id": 2923,
+            "local_id": 303,
+            "reference": "TDGS-668",
+            "name": "Smarowalne wieszaki resora Nissan Navara D21 D22",
+            "category_id": 14,
+            "active": 0,
+            "price": 325.2
+        },
+        {
+            "source_id": 2922,
+            "local_id": 304,
+            "reference": "4WTB-1610/BKT",
+            "name": "Wspornik drążków skrętnych Toyota LC100",
+            "category_id": 14,
+            "active": 0,
+            "price": 186.99
+        },
+        {
+            "source_id": 2921,
+            "local_id": 305,
+            "reference": "TDSP-016",
+            "name": "Zestaw do relokacjii pompy ABS Suzuki Jimny JB74",
+            "category_id": 14,
+            "active": 0,
+            "price": 105.69
+        },
+        {
+            "source_id": 2920,
+            "local_id": 306,
+            "reference": "TDAA-136",
+            "name": "Zestaw poduszek powietrznych zawieszenia Ford Ranger / VW Amarok",
+            "category_id": 16,
+            "active": 0,
+            "price": 3601.63
+        },
+        {
+            "source_id": 2919,
+            "local_id": 307,
+            "reference": "TDAA-113",
+            "name": "Zestaw poduszek powierznych zawieszenia Toyota Hilux Revo",
+            "category_id": 16,
+            "active": 0,
+            "price": 3601.63
+        }
+    ]
+}

@@ -1,0 +1,321 @@
+{
+    "category": {
+        "id_category": 17,
+        "name": "Tough Dog zestawy zawieszeń",
+        "link_rewrite": "tough-dog-zestawy-zawieszen"
+    },
+    "products": [
+        {
+            "id_product": 308,
+            "reference": "TD-RT9-1",
+            "active": 1,
+            "name": "Zestaw zawieszenia +45mm Ford Ranger 2022+ regulowany"
+        },
+        {
+            "id_product": 309,
+            "reference": "TD-DM-3",
+            "active": 1,
+            "name": "Zestaw Zawieszenia +40mm Isuzu D-Max 2020 + z regulacją"
+        },
+        {
+            "id_product": 310,
+            "reference": "TD-DM-2",
+            "active": 1,
+            "name": "Zestaw Zawieszenia +40mm Isuzu D-Max 2016-2020 z regulacją"
+        },
+        {
+            "id_product": 311,
+            "reference": "TD-LR-90",
+            "active": 1,
+            "name": "Zestaw zawieszenia +30mm Land Rover Defender 90"
+        },
+        {
+            "id_product": 312,
+            "reference": "TD-SJ-5",
+            "active": 1,
+            "name": "Zestaw zawieszenia +60mm Jimny JB74 5 drzwi + wahacze przód"
+        },
+        {
+            "id_product": 313,
+            "reference": "TD-SJ-4",
+            "active": 1,
+            "name": "Zestaw zawieszenia +60mm Jimny JB74 5 drzwi"
+        },
+        {
+            "id_product": 314,
+            "reference": "TD-TTU-2R",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +50mm Regulacja Foam Cell Toyota Tundra 2022+"
+        },
+        {
+            "id_product": 315,
+            "reference": "TD-SJ-60-3",
+            "active": 1,
+            "name": "Zestaw zawieszenia +60mm Suzuki Jimny JB74 2019+"
+        },
+        {
+            "id_product": 316,
+            "reference": "TD-SJ-60-2",
+            "active": 1,
+            "name": "Zestaw zawieszenia +60mm Suzuki Jimny JB74 + wzmacniane wahacze"
+        },
+        {
+            "id_product": 317,
+            "reference": "TD-GJT-1",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +40mm Foam Cell Regulacja Jeep Wrangler JL"
+        },
+        {
+            "id_product": 318,
+            "reference": "TD-JCT9",
+            "active": 1,
+            "name": "Zestaw zawieszenia JAC T9 +40mm"
+        },
+        {
+            "id_product": 319,
+            "reference": "TD-NP-75-1",
+            "active": 1,
+            "name": "Zestaw zawieszenia Nissan Patrol po 2000r BIG BORE+75mm z regulacją"
+        },
+        {
+            "id_product": 320,
+            "reference": "TD-250R-1",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +50mm Foam Cell Regulacja Toyota Land Cruiser LC250"
+        },
+        {
+            "id_product": 321,
+            "reference": "TD-AM22-1R",
+            "active": 1,
+            "name": "Zestaw zawieszenia +45mm VW Amarok 2022+"
+        },
+        {
+            "id_product": 322,
+            "reference": "TD-DR-1",
+            "active": 1,
+            "name": "Zestaw zawieszenia +50mm z regulacją tłumienia RAM 1500 DS (2013-2019)"
+        },
+        {
+            "id_product": 323,
+            "reference": "TD-SJ-3",
+            "active": 1,
+            "name": "Zestaw zawieszenia +40mm Jimny JB74 5 drzwi"
+        },
+        {
+            "id_product": 324,
+            "reference": "TD-DM-1",
+            "active": 1,
+            "name": "Zestaw Zawieszenia +40mm Isuzu D-Max 2012-2016 z regulacją"
+        },
+        {
+            "id_product": 325,
+            "reference": "TD-RP8-1",
+            "active": 1,
+            "name": "Zestaw zawieszenia +40mm Ford Ranger P8 z regulacją"
+        },
+        {
+            "id_product": 326,
+            "reference": "TD-SJ-40-1",
+            "active": 1,
+            "name": "Zestaw zawieszenia Tough Dog +40mm Suzuki Jimny 1998–2018 Foam Cell"
+        },
+        {
+            "id_product": 327,
+            "reference": "TD-78-1R",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +50mm Foam Cell Regulacja Toyota Land Cruiser LC78"
+        },
+        {
+            "id_product": 328,
+            "reference": "TD-SJ-40-2",
+            "active": 1,
+            "name": "Zestaw Zawieszenia +40mm Suzuki Jimny JB74"
+        },
+        {
+            "id_product": 329,
+            "reference": "TD-SJ-40-2.1",
+            "active": 1,
+            "name": "Zestaw zawieszenia +40mm Suzuki Jimny JB74 + wzmacniane wahacze"
+        },
+        {
+            "id_product": 330,
+            "reference": "TD-TLC80-1R",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +75mm Big Bore Regulacja Toyota Land Cruiser LC80"
+        },
+        {
+            "id_product": 331,
+            "reference": "TD-AM20-1R",
+            "active": 0,
+            "name": "Zestaw zawieszenia z regulacją VW Amarok 2010-2022 +20mm 0-300kg"
+        },
+        {
+            "id_product": 332,
+            "reference": "TD-NP-100-1R",
+            "active": 1,
+            "name": "Zestaw Zawieszenia Big Bore z regulacją Nissan Patrol od 2000r +100mm 0-300kg  ABS"
+        },
+        {
+            "id_product": 333,
+            "reference": "TD-LC100-1D",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +25mm Ralph przód + regulowany Foam Cell tył Toyota Land Cruiser LC100 IFS Diesel 0–300kg"
+        },
+        {
+            "id_product": 334,
+            "reference": "TD-LC100-1B",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +25mm Ralph przód + regulowany Foam Cell tył Toyota Land Cruiser LC100 IFS Benzyna 0–300kg"
+        },
+        {
+            "id_product": 335,
+            "reference": "TD-LC300-1R",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia Big Bore z Regulacją +50mm Toyota Land Cruiser LC300 VX, GXL, GX, Sahara, Sahara ZX 0–300kg"
+        },
+        {
+            "id_product": 336,
+            "reference": "TD-LC200-1R",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +40mm Foam Cell Regulacja Toyota Land Cruiser LC200"
+        },
+        {
+            "id_product": 337,
+            "reference": "TD-L200RAL-1R",
+            "active": 0,
+            "name": "Zestaw zawieszenia Ralph Shocks Toyota LC200 GX, GXL, VX +40mm 0-300kg"
+        },
+        {
+            "id_product": 338,
+            "reference": "TD-TTU-1R",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +50mm Foam Cell Regulacja Toyota Tundra 2007–2021"
+        },
+        {
+            "id_product": 339,
+            "reference": "TD-TLC90-1R",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +40mm Foam Cell Regulacja Toyota Land Cruiser LC95"
+        },
+        {
+            "id_product": 340,
+            "reference": "TD-MP-40-1",
+            "active": 1,
+            "name": "Zestaw Zawieszenia +40mm Mitsubishi Pajero od 5\/00"
+        },
+        {
+            "id_product": 341,
+            "reference": "TD-MP-40-1R",
+            "active": 1,
+            "name": "Zestaw Zawieszenia +40mm Mitsubishi Pajero od 5\/00 z regulacją"
+        },
+        {
+            "id_product": 342,
+            "reference": "TD-NP300R-1",
+            "active": 1,
+            "name": "Zestaw Zawieszenia +35mm Nissan Navara NP300 07\/2015 - 11\/2020 z regulacją"
+        },
+        {
+            "id_product": 343,
+            "reference": "TD-NP300-1",
+            "active": 1,
+            "name": "Zestaw Zawieszenia + 35mm Nissan Navara NP300 07\/2015-11\/2020"
+        },
+        {
+            "id_product": 344,
+            "reference": "TD-D40-1",
+            "active": 1,
+            "name": "Zestaw Zawieszenia +40mm Nissan Navara D40 12\/2005-2015"
+        },
+        {
+            "id_product": 345,
+            "reference": "TD-JLR-1",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +50mm Foam Cell Regulacja Jeep Wrangler JL 2018+"
+        },
+        {
+            "id_product": 346,
+            "reference": "TD-JK-1",
+            "active": 1,
+            "name": "Zestaw Zawieszenia +40mm Jeep Wrangler JK 2007-2018 wersja 5 drzwi z regulacją"
+        },
+        {
+            "id_product": 347,
+            "reference": "TD-NP-50R-1",
+            "active": 1,
+            "name": "Zestaw Zawieszenia Nissan Patrol + 50mm od 2000r z regulacją"
+        },
+        {
+            "id_product": 348,
+            "reference": "TD-NP-50-1",
+            "active": 1,
+            "name": "Zestaw Zawieszenia Nissan Patrol +50mm od 2000r"
+        },
+        {
+            "id_product": 349,
+            "reference": "TD-NP-125-1",
+            "active": 1,
+            "name": "Zestaw Zawieszenia BIG BORE Nissan Patrol +125mm od 2000r z regulacją wersja z ABS"
+        },
+        {
+            "id_product": 350,
+            "reference": "TD-THRR-1",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +40mm Foam Cell Regulacja Toyota Hilux Revo"
+        },
+        {
+            "id_product": 351,
+            "reference": "TD-THR-1",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +40mm Foam Cell Toyota Hilux Revo od 10\/2015r"
+        },
+        {
+            "id_product": 352,
+            "reference": "TD-THVR-1",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +40mm Foam Cell Regulacja Toyota Hilux Vigo"
+        },
+        {
+            "id_product": 353,
+            "reference": "TD-THV-1",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +40mm Foam Cell Toyota Hilux Vigo"
+        },
+        {
+            "id_product": 354,
+            "reference": "TD-150R-1",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +40mm Foam Cell Regulacja Toyota Land Cruiser 150"
+        },
+        {
+            "id_product": 355,
+            "reference": "TD-150-1",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +40mm Foam Cell Toyota Land Cruiser Prado 150"
+        },
+        {
+            "id_product": 356,
+            "reference": "TD-120R-1",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +40mm Foam Cell Regulacja Toyota Land Cruiser LC120"
+        },
+        {
+            "id_product": 357,
+            "reference": "TD-120-1",
+            "active": 1,
+            "name": "Tough Dog Zestaw Zawieszenia +40mm Foam Cell Toyota Land Cruiser LC120"
+        },
+        {
+            "id_product": 358,
+            "reference": "TD-SJ-60-1",
+            "active": 1,
+            "name": "Zestaw zawieszenia +60mm Suzuki Jimny (1998-2018)"
+        },
+        {
+            "id_product": 359,
+            "reference": "TD-SJ-80-1",
+            "active": 1,
+            "name": "Zestaw zawieszenia+ 80mm Suzuki Jimny JB74"
+        }
+    ]
+}

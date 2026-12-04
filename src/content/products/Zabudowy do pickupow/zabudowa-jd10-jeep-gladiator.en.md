@@ -19,6 +19,8 @@ inquiryOnly: true
 
 Aluminum JD10 truck bed canopy for Jeep Gladiator, with bolt-on, no-drill installation according to the manufacturer.
 
+The canopy includes two roof crossbars. A side storage compartment is available as an optional extra.
+
 ## Product details
 
 - **Material:** Aluminum alloy

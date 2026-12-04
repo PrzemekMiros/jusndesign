@@ -1,0 +1,23 @@
+{
+    "products": 52,
+    "images": 290,
+    "thumbnails": 1740,
+    "active": 50,
+    "inactive": 2,
+    "total": 236,
+    "errors": [],
+    "examples": [
+        {
+            "product": "http://localhost/prestashop8/index.php?controller=product&id_product=308&id_lang=1",
+            "image": "http://localhost/prestashop8/img/p/7/3/5/735.jpg"
+        },
+        {
+            "product": "http://localhost/prestashop8/index.php?controller=product&id_product=309&id_lang=1",
+            "image": "http://localhost/prestashop8/img/p/7/4/4/744.jpg"
+        },
+        {
+            "product": "http://localhost/prestashop8/index.php?controller=product&id_product=310&id_lang=1",
+            "image": "http://localhost/prestashop8/img/p/7/4/9/749.jpg"
+        }
+    ]
+}

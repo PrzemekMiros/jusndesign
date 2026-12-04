@@ -1,0 +1,28 @@
+[
+  {
+    "language": "pl",
+    "opening_words": 57,
+    "features": 6,
+    "detail_sections": 4,
+    "geo_questions": 7,
+    "faq_questions": 8,
+    "faq_without_emoji": true,
+    "configurator": true,
+    "one_star_block": true,
+    "no_unsupported_damping": true,
+    "all_component_codes": true
+  },
+  {
+    "language": "en",
+    "opening_words": 57,
+    "features": 6,
+    "detail_sections": 4,
+    "geo_questions": 7,
+    "faq_questions": 8,
+    "faq_without_emoji": true,
+    "configurator": true,
+    "one_star_block": true,
+    "no_unsupported_damping": true,
+    "all_component_codes": true
+  }
+]

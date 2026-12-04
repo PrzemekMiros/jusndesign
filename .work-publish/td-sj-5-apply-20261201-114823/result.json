@@ -1,0 +1,19 @@
+{
+    "products": 1,
+    "translations": 2,
+    "fields_per_translation": 2,
+    "target": "http:\/\/localhost\/prestashop8\/",
+    "languages": [
+        {
+            "id_lang": 1,
+            "iso_code": "pl"
+        },
+        {
+            "id_lang": 2,
+            "iso_code": "en"
+        }
+    ],
+    "source_csv_sha256": "ffc3dba7e6ed5fbe2e862a9bce74cc503b8aaa2dd9964ae0b8e02c432206002f",
+    "directory": "C:\/Users\/ZMIEN NAZWE 1\/Desktop\/Strony www\/jusndesign\/.work-publish\/td-sj-5-apply-20261201-114823",
+    "committed": true
+}
