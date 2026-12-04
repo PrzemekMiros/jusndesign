@@ -45,6 +45,7 @@ module.exports = function(eleventyConfig) {
     eleventyConfig.addPassthroughCopy("src/assets/fonts");
     eleventyConfig.addPassthroughCopy("src/contactForm.php");
     eleventyConfig.addPassthroughCopy("src/.htaccess");
+    eleventyConfig.addPassthroughCopy("src/.well-known");
     eleventyConfig.addPassthroughCopy("src/content/posts/img"); 
     eleventyConfig.addPassthroughCopy("src/content/articles/img"); 
     eleventyConfig.addPassthroughCopy("src/content/works/img"); 

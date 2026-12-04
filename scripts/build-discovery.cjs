@@ -30,12 +30,21 @@ function toMarkdown(html, url) {
 }
 
 function buildDiscovery(output = 'public') {
-  for (const lang of ['', 'en']) {
-    const directory = path.join(output, lang);
-    const url = `${origin}/${lang ? `${lang}/` : ''}`;
-    fs.writeFileSync(path.join(directory, 'index.md'), toMarkdown(fs.readFileSync(path.join(directory, 'index.html'), 'utf8'), url));
+  const walk = directory => {
+    if (path.basename(directory) === 'admin' || path.basename(directory) === 'static') return;
+    for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+      if (entry.isDirectory()) walk(path.join(directory, entry.name));
+    }
+    const htmlFile = path.join(directory, 'index.html');
+    if (!fs.existsSync(htmlFile)) return;
+    const relative = path.relative(output, directory).split(path.sep).filter(Boolean).join('/');
+    const url = `${origin}/${relative ? `${relative}/` : ''}`;
+    const html = fs.readFileSync(htmlFile, 'utf8');
+    if (!parse(html).querySelector('main')) return;
+    fs.writeFileSync(path.join(directory, 'index.md'), toMarkdown(html, url));
     fs.writeFileSync(path.join(directory, 'index.var'), 'URI: index.html\nContent-Type: text/html; charset=UTF-8; qs=1.0\n\nURI: index.md\nContent-Type: text/markdown; charset=UTF-8; qs=0.9\n');
-  }
+  };
+  walk(output);
   fs.writeFileSync(path.join(output, 'llms.txt'), `# JUSN Design Europe
 
 > Zabudowy i akcesoria do pickupów / Pickup canopies and accessories.

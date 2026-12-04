@@ -32,6 +32,11 @@ async function check(path, accept, type) {
     await check(`${home}index.md`, '*/*', 'text/markdown');
   }
   await check('/llms.txt', '*/*', 'text/plain');
+  const poppy = await check('/.well-known/poppy.json', '*/*', 'application/json');
+  const poppyData = await poppy.json();
+  assert.equal(poppyData.organization.domain, new URL(base).hostname.replace(/^www\./, ''));
+  assert.ok(poppyData.web && !poppyData.auth);
+  await check('/produkty/zabudowa-jd10-byd-shark/', 'text/markdown', 'text/markdown');
   const sitemap = await check('/sitemap.xml', '*/*', 'application/xml');
   assert.match(await sitemap.text(), /<urlset/);
   const robots = await check('/robots.txt', '*/*', 'text/plain');

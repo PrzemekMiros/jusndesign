@@ -34,27 +34,27 @@ Installation:
 ## Standardowe wyposażenie zabudowy:
 
 - Do zabudowy dołączane są dwie belki dachowe.
-- Zabudowa posiada otwierane tylne i boczne drzwi.  
+- Zabudowa posiada otwierane tylne i boczne drzwi.
 - Zamki drzwi posiadają zabezpieczenie gumowe zapobiegające przed dostawaniem się wilgoci, brudu, czy zamarzaniem.
-- Oświetlenie wewnętrzne, 
-- Światło stop, 
+- Oświetlenie wewnętrzne.
+- Światło stop.
 
 Uchwyty umożliwiające podnoszenie zabudowy do góry są bardzo przydatne gdy planujemy częsty demontaż zabudowy i chcemy umieszczać zabudowę na aucie za pomocą systemu podnoszącego np. do sufitu garażu. 
 
-- Otwierane stopnie, które umożliwiają wejście na dach zabudowy. 
-- Instalacje elektryczną
-- Okno wentylacyjne
-- Panel molle 
+- Otwierane stopnie, które umożliwiają wejście na dach zabudowy.
+- Instalacja elektryczna.
+- Okno wentylacyjne.
+- Panel molle.
 
 
 ## Opcjonalne wyposażenie: 
 
 - Schowek boczny.
-- Schowek umieszczony w drugim boku zabudowy
-- Schowek umieszczony na przednim panelu
-- Uchwyt na flage - przydatny przy poruszaniu się w warunkach pustynnych
-- Stolik turystyczny mocowany pod dachem zabudowy
-- Organizery dopasowane do bocznych schowków
+- Schowek umieszczony w drugim boku zabudowy.
+- Schowek umieszczony na przednim panelu.
+- Uchwyt na flagę – przydatny przy poruszaniu się w warunkach pustynnych.
+- Stolik turystyczny mocowany pod dachem zabudowy.
+- Organizery dopasowane do bocznych schowków.
 
 Posiadamy równie doskonałej jakości platformy wysuwane mocowane do podłogi paki - bez konieczności wiercenia otworów w podłodze.
 

@@ -22,4 +22,8 @@ for (const directory of ['public', 'public/en']) {
 assert.equal(fs.readFileSync('public/.htaccess', 'utf8'), fs.readFileSync('src/.htaccess', 'utf8'));
 assert.match(fs.readFileSync('public/robots.txt', 'utf8'), /Content-Signal: search=yes, ai-input=yes, ai-train=no/);
 assert.ok(fs.existsSync('public/llms.txt'));
+const poppy = JSON.parse(fs.readFileSync('public/.well-known/poppy.json', 'utf8'));
+assert.equal(poppy.organization.domain, 'jusndesigneurope.com');
+assert.ok(poppy.web && !poppy.auth && !poppy.apis && !poppy.agent);
+assert.ok(fs.existsSync('public/produkty/zabudowa-jd10-byd-shark/index.md'));
 console.log('Discovery artifact checks passed. Apache HTTP verification is still required after deployment.');
